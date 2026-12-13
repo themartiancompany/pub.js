@@ -27,9 +27,9 @@
 _NPM ?= false
 SHELL ?= bash
 PREFIX ?= /usr/local
-_PROGRAM=aspe
+_PROGRAM=pub
 _PROJECT_NPM=$(_PROGRAM)
-_PROJECT=asp-expanded
+_PROJECT=publishing-program
 _NAMESPACE=themartiancompany
 DOC_DIR=$(DESTDIR)$(PREFIX)/share/doc/$(_PROJECT)
 USR_DIR=$(DESTDIR)$(PREFIX)
